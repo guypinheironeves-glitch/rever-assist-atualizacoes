@@ -8,7 +8,7 @@
           "update_hash": "sha256:310c146bc91791425290f78032016e3501655460d458c94d34327d3d8ad0c7ed",
           "applications": {
             "gecko": {
-              "strict_min_version": "115.0"
+              "strict_min_version": "121.0"
             }
           }
         },
@@ -18,7 +18,7 @@
           "update_hash": "sha256:22febaf677ed5e083d631dfadbea707d83d3e00b1315790efdafba3ed0d314ec",
           "applications": {
             "gecko": {
-              "strict_min_version": "115.0"
+              "strict_min_version": "121.0"
             }
           }
         },
@@ -28,7 +28,17 @@
           "update_hash": "sha256:a9de96ff87e046d785b52667448e09ae8d74bfc88ef59ac6e5208a4c9188f91d",
           "applications": {
             "gecko": {
-              "strict_min_version": "115.0"
+              "strict_min_version": "121.0"
+            }
+          }
+        },
+        {
+          "version": "0.4.5",
+          "update_link": "https://guypinheironeves-glitch.github.io/rever-assist-atualizacoes/rever-assist-0.4.5.xpi",
+          "update_hash": "sha256:75f418798d51ebfa8da7f945b4e66ac7a14fcac00b5774dfc24ea732d33ec6a4",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "121.0"
             }
           }
         }

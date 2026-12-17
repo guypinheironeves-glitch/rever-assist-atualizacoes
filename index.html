@@ -41,15 +41,15 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--cinza);font
 <header><div class="topo"><img src="icone.png" alt=""><div><h1>Rever Assist</h1><p>Leitura de cartões-resposta no Projeto Rever · uso interno da CEI Editora</p></div></div></header>
 <main>
 <section class="cartao" aria-labelledby="titulo-instalar">
-<h2 id="titulo-instalar">Instalar a versão 0.4.4</h2>
+<h2 id="titulo-instalar">Instalar a versão 0.4.5</h2>
 <p class="sub">Escolha o seu navegador. A foto do cartão é lida no seu computador e nada é enviado para fora.</p>
 <div class="abas" role="tablist">
 <button type="button" role="tab" id="aba-fx" aria-controls="painel-fx" aria-selected="true">Firefox e Zen</button>
 <button type="button" role="tab" id="aba-ch" aria-controls="painel-ch" aria-selected="false">Chrome, Edge e Brave</button>
 </div>
 <div role="tabpanel" id="painel-fx" aria-labelledby="aba-fx">
-<a class="botao" href="rever-assist-0.4.4.xpi">Instalar no Firefox ou Zen</a>
-<p class="nota">Pacote assinado pela Mozilla. Precisa do Firefox 115 ou mais novo (o Zen já atende).</p>
+<a class="botao" href="rever-assist-0.4.5.xpi">Instalar no Firefox ou Zen</a>
+<p class="nota">Pacote assinado pela Mozilla. Precisa do Firefox 121 ou mais novo (o Zen já atende).</p>
 <ol class="passos">
 <li>Clique em <strong>Instalar no Firefox ou Zen</strong>.</li>
 <li>Se aparecer “O Firefox impediu que este site solicitasse a instalação de software”, clique em <strong>Continuar para instalação</strong>.</li>
@@ -57,7 +57,7 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--cinza);font
 <li>Fixe o ícone na barra: menu de extensões (peça de quebra-cabeça) › Rever Assist › Fixar na barra.</li>
 <li>Abra o Rever e use o ícone ou o atalho <code>Alt+Shift+R</code>.</li>
 </ol>
-<p class="nota">Depois disso, a extensão se atualiza sozinha. Para não esperar, use “Procurar atualização” no painel.</p>
+<p class="nota">Depois disso, a extensão se atualiza sozinha. Quando sair versão nova, o ícone ganha uma marca laranja e o painel mostra o botão “Atualizar agora”, para não esperar.</p>
 <details><summary>Deu erro na instalação?</summary>
 <p><strong>“Este complemento parece estar corrompido” ou “não verificado”:</strong> era o pacote antigo, sem assinatura. Remova a versão antiga em <code>about:addons</code> e instale por esta página.</p>
 <p><strong>Não aparece nenhuma janela:</strong> confira se o download foi bloqueado na barra de endereço e clique em Permitir.</p>
@@ -65,7 +65,7 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--cinza);font
 </details>
 </div>
 <div role="tabpanel" id="painel-ch" aria-labelledby="aba-ch" hidden>
-<a class="botao" href="rever-assist-chrome-0.4.4.zip" download>Baixar pacote para Chrome, Edge e Brave</a>
+<a class="botao" href="rever-assist-chrome-0.4.5.zip" download>Baixar pacote para Chrome, Edge e Brave</a>
 <p class="nota">Esses navegadores só instalam extensões fora da loja como pasta, no modo do desenvolvedor.</p>
 <ol class="passos">
 <li>Baixe o pacote e descompacte numa pasta fixa, por exemplo <code>Documentos\Rever Assist</code>. Não apague essa pasta depois.</li>
@@ -73,14 +73,15 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--cinza);font
 <li>Ative o <strong>Modo do desenvolvedor</strong> (no Chrome fica no canto superior direito, no Edge na coluna da esquerda).</li>
 <li>Clique em <strong>Carregar sem compactação</strong> e escolha a pasta do passo 1.</li>
 <li>Fixe o ícone na barra (peça de quebra-cabeça › alfinete) e abra o Rever.</li>
+<li>Quando sair versão nova, o ícone ganha uma marca laranja e o painel avisa. Aí é só seguir “Como atualizar”, abaixo.</li>
 </ol>
 <details><summary>Como atualizar nesses navegadores</summary>
 <p>O botão “Procurar atualização” avisa quando há versão nova. Baixe o pacote de novo, substitua os arquivos da mesma pasta e clique em <strong>Recarregar</strong> (seta circular) no cartão do Rever Assist na tela de extensões. Suas preferências e o histórico continuam.</p>
 </details>
 </div>
 </section>
-<section class="cartao"><h3>O que mudou na 0.4.4</h3><ul><li>Modo claro e escuro à escolha: botão ◐ no topo do painel e “tema” na janela do ícone (Automático, Claro ou Escuro). A escolha vale para o painel e a janela ao mesmo tempo.</li></ul></section>
-<section class="cartao"><details style="border:0;padding:0;margin:0"><summary>Versões anteriores para Firefox e Zen</summary><ul><li><a href="rever-assist-0.4.3.xpi">0.4.3</a></li><li><a href="rever-assist-0.4.2.xpi">0.4.2</a></li></ul></details></section>
+<section class="cartao"><h3>O que mudou na 0.4.5</h3><ul><li>Todo navegador fica sabendo quando sai versão nova: o ícone da extensão ganha uma marca laranja e o painel e a janela do ícone mostram o aviso.</li><li>Firefox e Zen: botão “Atualizar agora”. Chrome, Edge e Brave: botão “Baixar versão nova”, que abre esta página na aba certa.</li><li>A verificação roda sozinha a cada 6 horas, mesmo com o painel fechado. Agora exige Firefox 121 ou mais novo.</li></ul></section>
+<section class="cartao"><details style="border:0;padding:0;margin:0"><summary>Versões anteriores para Firefox e Zen</summary><ul><li><a href="rever-assist-0.4.4.xpi">0.4.4</a></li><li><a href="rever-assist-0.4.3.xpi">0.4.3</a></li><li><a href="rever-assist-0.4.2.xpi">0.4.2</a></li></ul></details></section>
 </main>
 <footer>Página gerada automaticamente a cada versão publicada. Fonte Poppins sob a licença SIL OFL.</footer>
 <script>
@@ -89,7 +90,7 @@ footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--cinza);font
   function ativar(a){abas.forEach(function(b){var on=b===a;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});}
   abas.forEach(function(a,i){a.addEventListener('click',function(){ativar(a);});
     a.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=abas[(i+(e.key==='ArrowRight'?1:abas.length-1))%abas.length];ativar(n);n.focus();}});});
-  if(!/firefox|zen/i.test(navigator.userAgent))ativar(document.getElementById('aba-ch'));else ativar(document.getElementById('aba-fx'));
+  var h=location.hash;if(h==='#chrome')ativar(document.getElementById('aba-ch'));else if(h==='#firefox')ativar(document.getElementById('aba-fx'));else if(!/firefox|zen/i.test(navigator.userAgent))ativar(document.getElementById('aba-ch'));else ativar(document.getElementById('aba-fx'));
   document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
     var t=b.getAttribute('data-copiar');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar';},1600);},function(){b.textContent=t;});});});
 })();
