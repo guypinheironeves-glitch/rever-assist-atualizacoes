@@ -11,6 +11,16 @@
               "strict_min_version": "115.0"
             }
           }
+        },
+        {
+          "version": "0.4.3",
+          "update_link": "https://guypinheironeves-glitch.github.io/rever-assist-atualizacoes/rever-assist-0.4.3.xpi",
+          "update_hash": "sha256:22febaf677ed5e083d631dfadbea707d83d3e00b1315790efdafba3ed0d314ec",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
         }
       ]
     }
