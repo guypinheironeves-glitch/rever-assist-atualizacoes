@@ -1,7 +1,18 @@
 {
   "addons": {
     "rever-assist@cei-editora.interno": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.4.2",
+          "update_link": "https://guypinheironeves-glitch.github.io/rever-assist-atualizacoes/rever-assist-0.4.2.xpi",
+          "update_hash": "sha256:310c146bc91791425290f78032016e3501655460d458c94d34327d3d8ad0c7ed",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "115.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
